@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recepta · Recepcionista con IA para centros de fisioterapia</title>
+<meta name="description" content="Un recepcionista con inteligencia artificial que contesta las llamadas de tu centro de fisioterapia 24/7, responde dudas y toma citas mientras tú tratas a tus pacientes.">
+<style>
+  :root{
+    --bg:#f7f6f2; --ink:#1d2a2a; --muted:#5b6866; --brand:#0f766e; --brand-dark:#0b5a54;
+    --card:#ffffff; --line:#e3e0d8; --accent:#f2b84b;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  a{color:var(--brand)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{padding:20px 0}
+  header .wrap{display:flex;justify-content:space-between;align-items:center}
+  .logo{font-weight:800;font-size:1.35rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+  .logo span{color:var(--brand)}
+  .btn{display:inline-block;background:var(--brand);color:#fff;padding:14px 24px;border-radius:10px;text-decoration:none;font-weight:600;border:0;font-size:1rem;cursor:pointer}
+  .btn:hover{background:var(--brand-dark)}
+  .btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+  .hero{padding:56px 0 72px}
+  .hero h1{font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.12;margin:0 0 20px;letter-spacing:-.02em;max-width:780px}
+  .hero p.lead{font-size:1.2rem;color:var(--muted);max-width:640px;margin:0 0 32px}
+  .hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .note{font-size:.9rem;color:var(--muted);margin-top:16px}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 12px;letter-spacing:-.01em}
+  .sub{color:var(--muted);max-width:640px;margin:0 0 36px}
+  .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .card h3{margin:0 0 8px;font-size:1.1rem}
+  .card p{margin:0;color:var(--muted)}
+  .num{font-size:2rem;font-weight:800;color:var(--brand);line-height:1}
+  .demo{background:var(--ink);color:#fff;border-radius:18px;padding:40px;display:grid;gap:28px;grid-template-columns:1fr 1fr;align-items:center}
+  .demo p{color:#c9d3d1}
+  .bubble{background:#2b3b3b;border-radius:12px;padding:12px 16px;margin:8px 0;font-size:.95rem}
+  .bubble.ai{background:var(--brand)}
+  .bubble small{display:block;opacity:.7;font-size:.75rem;margin-bottom:2px}
+  .price{border:2px solid var(--brand)}
+  .price .amount{font-size:2.4rem;font-weight:800}
+  .price ul{padding-left:20px;color:var(--muted)}
+  form{display:grid;gap:14px;max-width:560px}
+  label{font-weight:600;font-size:.95rem}
+  input,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+  .check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.9rem;color:var(--muted)}
+  .check input{width:auto;margin-top:5px}
+  footer{padding:32px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+  @media (max-width:760px){.demo{grid-template-columns:1fr;padding:28px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">Recepta<span>.</span></a>
+    <a class="btn ghost" href="#contacto">Quiero mi demo</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1>Mientras tratas a un paciente, otro te llama… y acaba en otra clínica.</h1>
+    <p class="lead">Recepta es un recepcionista con inteligencia artificial para centros de fisioterapia. Contesta tus llamadas 24/7, resuelve las dudas de siempre y toma las citas, para que tú no tengas que soltar al paciente para coger el teléfono.</p>
+    <div class="ctas">
+      <a class="btn" href="#contacto">Quiero oír la demo de mi centro</a>
+      <a class="btn ghost" href="#como-funciona">Cómo funciona</a>
+    </div>
+    <p class="note">Gratis y sin compromiso: preparo una demo con los datos públicos de tu centro y te la envío.</p>
+  </div>
+
+  <section id="problema">
+    <div class="wrap">
+      <h2>El teléfono no espera a que acabes la sesión</h2>
+      <p class="sub">En un centro pequeño no hay nadie en recepción. Cada llamada sin contestar es un posible paciente que prueba con el siguiente de Google.</p>
+      <div class="grid">
+        <div class="card"><div class="num">45–60 min</div><h3>con las manos ocupadas</h3><p>Lo que dura una sesión. No puedes parar para coger el teléfono.</p></div>
+        <div class="card"><div class="num">Fuera de horario</div><h3>también llaman</h3><p>Muchas personas buscan fisio al salir del trabajo o el fin de semana.</p></div>
+        <div class="card"><div class="num">Siempre lo mismo</div><h3>precios, horarios, bonos</h3><p>Las mismas preguntas una y otra vez, que te quitan tiempo de tratar.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <h2>Qué hace tu recepcionista</h2>
+      <p class="sub">Habla con la información real de tu centro. Si no sabe algo, no se lo inventa: toma nota y te lo pasa.</p>
+      <div class="grid">
+        <div class="card"><h3>📞 Contesta 24/7</h3><p>Al primer tono, también por la noche y en festivos. Avisa desde el principio de que es una IA.</p></div>
+        <div class="card"><h3>💬 Resuelve dudas</h3><p>Precios, bonos, mutuas, horario, cómo llegar, qué traer a la primera visita.</p></div>
+        <div class="card"><h3>📅 Toma citas</h3><p>Propone un hueco y te pasa nombre, teléfono y motivo general para que lo confirmes.</p></div>
+        <div class="card"><h3>🚨 Sabe cuándo parar</h3><p>Si es urgente, te pasa el recado al momento. Si es una emergencia, indica llamar al 112. No da consejos médicos.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="demo">
+    <div class="wrap">
+      <div class="demo">
+        <div>
+          <h2>Óyelo con los datos de tu centro</h2>
+          <p>No te enseño un vídeo genérico: preparo una demo con tu nombre, tus horarios y tus precios (sacados de tu web o tu ficha de Google) y la pruebas tú mismo llamando.</p>
+          <a class="btn" href="#contacto">Pedir mi demo gratis</a>
+        </div>
+        <div aria-label="Ejemplo de conversación">
+          <div class="bubble ai"><small>Recepcionista IA</small>Hola, has llamado a Fisio Ejemplo. Te atiende su asistente virtual: soy una inteligencia artificial. ¿En qué puedo ayudarte?</div>
+          <div class="bubble"><small>Paciente</small>Quería saber si tenéis bonos y si hay hueco el martes por la tarde.</div>
+          <div class="bubble ai"><small>Recepcionista IA</small>Sí, tenemos un bono de cinco sesiones por doscientos euros. El martes podría ofrecerte las seis de la tarde. ¿Te viene bien?</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="precio">
+    <div class="wrap">
+      <h2>Precio orientativo</h2>
+      <p class="sub">Menos que unas horas de recepcionista al mes. Empieza con un piloto gratuito y decide con datos.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Piloto</h3>
+          <div class="amount" style="font-size:2.4rem;font-weight:800">0 €</div>
+          <ul><li>30 días</li><li>Configurado con tus datos</li><li>Informe de llamadas y citas al final</li></ul>
+        </div>
+        <div class="card price">
+          <h3>Plan Centro</h3>
+          <div class="amount">desde 99 €<span style="font-size:1rem;font-weight:400"> /mes + IVA</span></div>
+          <ul><li>Atención 24/7</li><li>Ajustes cuando cambien tus precios u horarios</li><li>Informe mensual: llamadas, citas y horas ahorradas</li><li>Sin permanencia</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap">
+      <h2>Pide la demo de tu centro</h2>
+      <p class="sub">Déjame el nombre de tu centro y te envío tu demo en 48 horas laborables.</p>
+      <form id="form-contacto">
+        <div><label for="nombre">Tu nombre</label><input id="nombre" name="nombre" required></div>
+        <div><label for="centro">Nombre del centro y ciudad</label><input id="centro" name="centro" required></div>
+        <div><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+        <div><label for="web">Web o ficha de Google (opcional)</label><input id="web" name="web"></div>
+        <label class="check"><input type="checkbox" required><span>He leído el <a href="privacidad.html">aviso de privacidad</a> y acepto que usen estos datos solo para enviarme la demo.</span></label>
+        <button class="btn" type="submit">Preparar mi solicitud</button>
+        <p class="note">Esta web no guarda ningún dato: te prepara el mensaje y eliges cómo enviarlo. También puedes escribir directamente a <b>contacto.recepta@gmail.com</b>.</p>
+      </form>
+      <div id="resultado" class="card" style="display:none;max-width:560px;margin-top:20px;border:2px solid var(--brand)">
+        <h3>✅ Tu mensaje está listo</h3>
+        <p style="margin-bottom:14px">Elige cómo enviarlo a <b>contacto.recepta@gmail.com</b>:</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn" id="env-gmail" target="_blank" rel="noopener">Enviar con Gmail</a>
+          <a class="btn ghost" id="env-outlook" target="_blank" rel="noopener">Enviar con Outlook</a>
+          <a class="btn ghost" id="env-app">Abrir mi programa de correo</a>
+          <button class="btn ghost" type="button" id="env-copiar">Copiar mensaje</button>
+        </div>
+        <pre id="env-texto" style="white-space:pre-wrap;background:var(--bg);border-radius:8px;padding:12px;font-family:inherit;margin:14px 0 0;color:var(--muted)"></pre>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © 2026 Recepta · <a href="privacidad.html">Aviso de privacidad</a> · Las conversaciones de demostración las genera una inteligencia artificial.
+  </div>
+</footer>
+
+<script>
+  // Sin servidor: el formulario prepara un email. CONTACTO_EMAIL se cambia por tu email antes de publicar.
+  const CONTACTO_EMAIL = "contacto.recepta@gmail.com";
+  document.getElementById("form-contacto").addEventListener("submit", function (e) {
+    e.preventDefault();
+    const f = e.target;
+    const asunto = "Quiero la demo de mi centro";
+    const cuerpo =
+      "Hola, me gustaría recibir la demo de Recepta.\n\n" +
+      "Nombre: " + f.nombre.value + "\n" +
+      "Centro y ciudad: " + f.centro.value + "\n" +
+      "Email: " + f.email.value + "\n" +
+      "Web / ficha: " + (f.web.value || "—");
+    const s = encodeURIComponent(asunto), b = encodeURIComponent(cuerpo), to = encodeURIComponent(CONTACTO_EMAIL);
+    document.getElementById("env-gmail").href = "https://mail.google.com/mail/?view=cm&fs=1&to=" + to + "&su=" + s + "&body=" + b;
+    document.getElementById("env-outlook").href = "https://outlook.live.com/mail/0/deeplink/compose?to=" + to + "&subject=" + s + "&body=" + b;
+    document.getElementById("env-app").href = "mailto:" + CONTACTO_EMAIL + "?subject=" + s + "&body=" + b;
+    document.getElementById("env-texto").textContent = "Para: " + CONTACTO_EMAIL + "\nAsunto: " + asunto + "\n\n" + cuerpo;
+    document.getElementById("env-copiar").onclick = function () {
+      const btn = this, t = "Para: " + CONTACTO_EMAIL + "\nAsunto: " + asunto + "\n\n" + cuerpo;
+      const ok = () => { btn.textContent = "Copiado ✓"; setTimeout(() => btn.textContent = "Copiar mensaje", 1500); };
+      if (navigator.clipboard) navigator.clipboard.writeText(t).then(ok, ok); else ok();
+    };
+    const r = document.getElementById("resultado");
+    r.style.display = "block";
+    r.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+</script>
+</body>
+</html>
